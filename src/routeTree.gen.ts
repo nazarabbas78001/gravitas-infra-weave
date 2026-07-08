@@ -9,38 +9,128 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as WhyChooseUsRouteImport } from './routes/why-choose-us'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as SisterGraEnergyRouteImport } from './routes/sister.gra-energy'
+import { Route as SisterGeoResourcesRouteImport } from './routes/sister.geo-resources'
 
+const WhyChooseUsRoute = WhyChooseUsRouteImport.update({
+  id: '/why-choose-us',
+  path: '/why-choose-us',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SisterGraEnergyRoute = SisterGraEnergyRouteImport.update({
+  id: '/sister/gra-energy',
+  path: '/sister/gra-energy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SisterGeoResourcesRoute = SisterGeoResourcesRouteImport.update({
+  id: '/sister/geo-resources',
+  path: '/sister/geo-resources',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/why-choose-us': typeof WhyChooseUsRoute
+  '/sister/geo-resources': typeof SisterGeoResourcesRoute
+  '/sister/gra-energy': typeof SisterGraEnergyRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/why-choose-us': typeof WhyChooseUsRoute
+  '/sister/geo-resources': typeof SisterGeoResourcesRoute
+  '/sister/gra-energy': typeof SisterGraEnergyRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/why-choose-us': typeof WhyChooseUsRoute
+  '/sister/geo-resources': typeof SisterGeoResourcesRoute
+  '/sister/gra-energy': typeof SisterGraEnergyRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/why-choose-us'
+    | '/sister/geo-resources'
+    | '/sister/gra-energy'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/why-choose-us'
+    | '/sister/geo-resources'
+    | '/sister/gra-energy'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/why-choose-us'
+    | '/sister/geo-resources'
+    | '/sister/gra-energy'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  WhyChooseUsRoute: typeof WhyChooseUsRoute
+  SisterGeoResourcesRoute: typeof SisterGeoResourcesRoute
+  SisterGraEnergyRoute: typeof SisterGraEnergyRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/why-choose-us': {
+      id: '/why-choose-us'
+      path: '/why-choose-us'
+      fullPath: '/why-choose-us'
+      preLoaderRoute: typeof WhyChooseUsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -48,11 +138,30 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sister/gra-energy': {
+      id: '/sister/gra-energy'
+      path: '/sister/gra-energy'
+      fullPath: '/sister/gra-energy'
+      preLoaderRoute: typeof SisterGraEnergyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sister/geo-resources': {
+      id: '/sister/geo-resources'
+      path: '/sister/geo-resources'
+      fullPath: '/sister/geo-resources'
+      preLoaderRoute: typeof SisterGeoResourcesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  WhyChooseUsRoute: WhyChooseUsRoute,
+  SisterGeoResourcesRoute: SisterGeoResourcesRoute,
+  SisterGraEnergyRoute: SisterGraEnergyRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
