@@ -11,16 +11,16 @@ const orgs: Org[] = [
     name: "GRA Energy",
     to: "/sister/gra-energy",
     items: [
-      { label: "Solar Energy Systems", to: "/sister/gra-energy#solar" },
-      { label: "HEIS – Irrigation Systems", to: "/sister/gra-energy#heis" },
+      { label: "Solar Energy Systems", to: "/sister/gra-energy" },
+      { label: "HEIS – Irrigation Systems", to: "/sister/gra-energy" },
     ],
   },
   {
     name: "Geo Resources Associates",
     to: "/sister/geo-resources",
     items: [
-      { label: "PCPS – Parabolic Segments", to: "/sister/geo-resources#pcps" },
-      { label: "Laser Land Levellers", to: "/sister/geo-resources#laser" },
+      { label: "PCPS – Parabolic Segments", to: "/sister/geo-resources" },
+      { label: "Laser Land Levellers", to: "/sister/geo-resources" },
     ],
   },
 ];
@@ -51,21 +51,18 @@ export function Header() {
               <div className="grid grid-cols-2 gap-2 rounded-2xl border border-border bg-popover p-4 shadow-2xl">
                 {orgs.map((o) => (
                   <div key={o.name} className="rounded-xl p-3 hover:bg-secondary/60">
-                    <Link
-                      to={o.to}
-                      className="mb-2 block text-sm font-bold text-primary"
-                    >
+                    <Link to={o.to} className="mb-2 block text-sm font-bold text-primary">
                       {o.name}
                     </Link>
                     <ul className="space-y-1.5">
                       {o.items.map((s) => (
-                        <li key={s.to}>
-                          <a
-                            href={s.to}
+                        <li key={s.label}>
+                          <Link
+                            to={s.to}
                             className="block rounded-md px-2 py-1.5 text-sm text-foreground/75 hover:bg-background hover:text-primary"
                           >
                             {s.label}
-                          </a>
+                          </Link>
                         </li>
                       ))}
                     </ul>
@@ -99,8 +96,12 @@ export function Header() {
       {open && (
         <div className="border-t border-border bg-background lg:hidden">
           <div className="container-x space-y-1 py-4">
-            <MobileLink to="/" onClick={() => setOpen(false)}>Home</MobileLink>
-            <MobileLink to="/about" onClick={() => setOpen(false)}>About Us</MobileLink>
+            <MobileLink to="/" onClick={() => setOpen(false)}>
+              Home
+            </MobileLink>
+            <MobileLink to="/about" onClick={() => setOpen(false)}>
+              About Us
+            </MobileLink>
 
             <button
               onClick={() => setMobileSisters(!mobileSisters)}
@@ -118,19 +119,21 @@ export function Header() {
                       className="flex w-full items-center justify-between rounded-md px-3 py-2 text-sm font-semibold text-primary hover:bg-secondary"
                     >
                       {o.name}
-                      <ChevronDown className={`h-4 w-4 transition ${mobileOrg === o.name ? "rotate-180" : ""}`} />
+                      <ChevronDown
+                        className={`h-4 w-4 transition ${mobileOrg === o.name ? "rotate-180" : ""}`}
+                      />
                     </button>
                     {mobileOrg === o.name && (
                       <ul className="ml-3 space-y-1 border-l border-border pl-3">
                         {o.items.map((s) => (
-                          <li key={s.to}>
-                            <a
-                              href={s.to}
+                          <li key={s.label}>
+                            <Link
+                              to={s.to}
                               onClick={() => setOpen(false)}
                               className="block rounded-md px-3 py-2 text-sm text-foreground/75 hover:bg-secondary"
                             >
                               {s.label}
-                            </a>
+                            </Link>
                           </li>
                         ))}
                       </ul>
@@ -140,8 +143,12 @@ export function Header() {
               </div>
             )}
 
-            <MobileLink to="/why-choose-us" onClick={() => setOpen(false)}>Why Choose Us</MobileLink>
-            <MobileLink to="/contact" onClick={() => setOpen(false)}>Contact</MobileLink>
+            <MobileLink to="/why-choose-us" onClick={() => setOpen(false)}>
+              Why Choose Us
+            </MobileLink>
+            <MobileLink to="/contact" onClick={() => setOpen(false)}>
+              Contact
+            </MobileLink>
           </div>
         </div>
       )}
@@ -162,7 +169,15 @@ function NavLink({ to, children }: { to: string; children: React.ReactNode }) {
   );
 }
 
-function MobileLink({ to, children, onClick }: { to: string; children: React.ReactNode; onClick: () => void }) {
+function MobileLink({
+  to,
+  children,
+  onClick,
+}: {
+  to: string;
+  children: React.ReactNode;
+  onClick: () => void;
+}) {
   return (
     <Link
       to={to}

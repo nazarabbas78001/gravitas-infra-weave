@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteLayout } from "../components/SiteLayout";
+import { ScrollToTop } from "../components/ScrollToTop";
 
 function NotFoundComponent() {
   return (
@@ -79,10 +80,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "GRA Energy Private Limited — Solar, Irrigation & Infrastructure" },
-      { name: "description", content: "GRA Energy Private Limited delivers solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and laser land levellers across Pakistan." },
+      {
+        name: "description",
+        content:
+          "GRA Energy Private Limited delivers solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and laser land levellers across Pakistan.",
+      },
       { name: "author", content: "GRA Energy Private Limited" },
       { property: "og:title", content: "GRA Energy Private Limited" },
-      { property: "og:description", content: "Solar energy, precision irrigation, and precast infrastructure engineered for Pakistan's growth." },
+      {
+        property: "og:description",
+        content:
+          "Solar energy, precision irrigation, and precast infrastructure engineered for Pakistan's growth.",
+      },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "GRA Energy Private Limited" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -91,7 +100,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "stylesheet", href: appCss },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap",
+      },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
   }),
@@ -120,6 +132,7 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
+      <ScrollToTop />
       <SiteLayout>
         <Outlet />
       </SiteLayout>

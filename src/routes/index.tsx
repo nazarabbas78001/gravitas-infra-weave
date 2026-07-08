@@ -4,15 +4,32 @@ import solarImg from "@/assets/solar.jpg";
 import heisImg from "@/assets/heis.jpg";
 import pcpsImg from "@/assets/pcps.jpg";
 import laserImg from "@/assets/laser-leveller.jpg";
-import { ArrowRight, Sun, Droplets, Boxes, Ruler, Zap, Leaf, ShieldCheck } from "lucide-react";
+import {
+  ArrowRight,
+  Sun,
+  Droplets,
+  Boxes,
+  Ruler,
+  Zap,
+  Leaf,
+  ShieldCheck,
+  MapPin,
+} from "lucide-react";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "GRA Energy Private Limited — Powering Pakistan's Future" },
-      { name: "description", content: "Solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and laser land levellers by GRA Energy Private Limited." },
+      {
+        name: "description",
+        content:
+          "Solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and laser land levellers by GRA Energy Private Limited.",
+      },
       { property: "og:title", content: "GRA Energy Private Limited" },
-      { property: "og:description", content: "Solar, irrigation and precast infrastructure engineered for Pakistan." },
+      {
+        property: "og:description",
+        content: "Solar, irrigation and precast infrastructure engineered for Pakistan.",
+      },
     ],
     links: [{ rel: "canonical", href: "/" }],
   }),
@@ -30,7 +47,10 @@ function HomePage() {
         </div>
         {/* Floating orbs */}
         <div className="pointer-events-none absolute -left-20 top-20 h-72 w-72 rounded-full bg-brand-orange/30 blur-3xl animate-pulse-glow" />
-        <div className="pointer-events-none absolute right-0 top-1/3 h-96 w-96 rounded-full bg-brand-blue/30 blur-3xl animate-pulse-glow" style={{ animationDelay: "2s" }} />
+        <div
+          className="pointer-events-none absolute right-0 top-1/3 h-96 w-96 rounded-full bg-brand-blue/30 blur-3xl animate-pulse-glow"
+          style={{ animationDelay: "2s" }}
+        />
 
         <div className="container-x relative z-10 grid gap-10 py-24 md:py-36 lg:grid-cols-12">
           <div className="lg:col-span-8">
@@ -39,13 +59,12 @@ function HomePage() {
               Energy · Irrigation · Infrastructure
             </span>
             <h1 className="mt-6 font-display text-4xl font-extrabold leading-[1.05] sm:text-5xl md:text-6xl lg:text-7xl">
-              Powering growth from{" "}
-              <span className="text-gradient-flame">soil to sun</span>.
+              Powering growth from <span className="text-gradient-flame">soil to sun</span>.
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-white/80">
-              GRA Energy Private Limited is a diversified engineering group delivering
-              solar systems, precision irrigation, and precast infrastructure through
-              its sister organizations across Pakistan.
+              GRA Energy Private Limited is a diversified engineering group delivering solar
+              systems, precision irrigation, and precast infrastructure through its sister
+              organizations across Pakistan.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
@@ -82,13 +101,16 @@ function HomePage() {
       {/* SISTER ORGANIZATIONS */}
       <section className="container-x py-20 md:py-28">
         <div className="max-w-3xl">
-          <p className="text-sm font-semibold uppercase tracking-widest text-brand-orange">Our Group</p>
+          <p className="text-sm font-semibold uppercase tracking-widest text-brand-orange">
+            Our Group
+          </p>
           <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl md:text-5xl">
-            Two sister organizations. <span className="text-gradient-brand">One shared mission.</span>
+            Two sister organizations.{" "}
+            <span className="text-gradient-brand">One shared mission.</span>
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Under the GRA Energy umbrella, each company specializes in a distinct
-            product family — together powering agriculture, homes, and infrastructure.
+            Under the GRA Energy umbrella, each company specializes in a distinct product family —
+            together powering agriculture, homes, and infrastructure.
           </p>
         </div>
 
@@ -121,26 +143,99 @@ function HomePage() {
       {/* PRODUCT SHOWCASE STRIP */}
       <section className="border-y border-border bg-secondary/40 py-20">
         <div className="container-x">
-          <h3 className="mb-10 text-center text-2xl font-extrabold sm:text-3xl">Core Product Lines</h3>
+          <h3 className="mb-10 text-center text-2xl font-extrabold sm:text-3xl">
+            Core Product Lines
+          </h3>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             {[
-              { img: solarImg, title: "Solar Energy Systems", href: "/sister/gra-energy#solar", parent: "GRA Energy" },
-              { img: heisImg, title: "HEIS Irrigation", href: "/sister/gra-energy#heis", parent: "GRA Energy" },
-              { img: pcpsImg, title: "PCPS Segments", href: "/sister/geo-resources#pcps", parent: "Geo Resources" },
-              { img: laserImg, title: "Laser Land Leveller", href: "/sister/geo-resources#laser", parent: "Geo Resources" },
+              {
+                img: solarImg,
+                title: "Solar Energy Systems",
+                href: "/sister/gra-energy",
+                parent: "GRA Energy",
+              },
+              {
+                img: heisImg,
+                title: "HEIS Irrigation",
+                href: "/sister/gra-energy",
+                parent: "GRA Energy",
+              },
+              {
+                img: pcpsImg,
+                title: "PCPS Segments",
+                href: "/sister/geo-resources",
+                parent: "Geo Resources",
+              },
+              {
+                img: laserImg,
+                title: "Laser Land Leveller",
+                href: "/sister/geo-resources",
+                parent: "Geo Resources",
+              },
             ].map((p) => (
-              <a key={p.title} href={p.href} className="group overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition hover:shadow-[var(--shadow-elegant)]">
+              <Link
+                key={p.title}
+                to={p.href}
+                className="group overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition hover:shadow-[var(--shadow-elegant)]"
+              >
                 <div className="aspect-[4/3] overflow-hidden">
-                  <img src={p.img} alt={p.title} loading="lazy" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+                  <img
+                    src={p.img}
+                    alt={p.title}
+                    loading="lazy"
+                    className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                  />
                 </div>
                 <div className="p-5">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-brand-orange">{p.parent}</p>
+                  <p className="text-xs font-semibold uppercase tracking-wider text-brand-orange">
+                    {p.parent}
+                  </p>
                   <h4 className="mt-1 text-lg font-bold">{p.title}</h4>
                   <span className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary">
-                    Explore <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
+                    Explore{" "}
+                    <ArrowRight className="h-3.5 w-3.5 transition group-hover:translate-x-1" />
                   </span>
                 </div>
-              </a>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* OUR IMPACT */}
+      <section className="relative overflow-hidden py-20 text-white md:py-28">
+        <div className="absolute inset-0">
+          <img src={heroImg} alt="" className="h-full w-full object-cover object-[center_30%]" />
+          <div className="absolute inset-0 bg-primary/85" />
+        </div>
+        <div className="container-x relative z-10">
+          <div className="max-w-2xl">
+            <p className="text-sm font-semibold uppercase tracking-widest text-brand-yellow">
+              Our Impact
+            </p>
+            <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl md:text-5xl">
+              Measurable results, on the ground.
+            </h2>
+            <p className="mt-4 text-lg text-white/80">
+              Numbers that reflect real installations, real fields, and real savings delivered
+              across Pakistan.
+            </p>
+          </div>
+          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              { icon: Zap, n: "12+ MW", l: "Solar Capacity Installed" },
+              { icon: Droplets, n: "60%", l: "Avg. Water Savings (HEIS)" },
+              { icon: Leaf, n: "30%", l: "Water Saved via Laser Levelling" },
+              { icon: MapPin, l: "Provinces Served", n: "4" },
+            ].map((s) => (
+              <div
+                key={s.l}
+                className="rounded-2xl border border-white/15 bg-white/10 p-6 backdrop-blur-sm"
+              >
+                <s.icon className="h-6 w-6 text-brand-yellow" />
+                <p className="mt-4 font-display text-3xl font-extrabold">{s.n}</p>
+                <p className="mt-1 text-sm text-white/75">{s.l}</p>
+              </div>
             ))}
           </div>
         </div>
@@ -150,24 +245,41 @@ function HomePage() {
       <section className="container-x py-20 md:py-28">
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
-            <p className="text-sm font-semibold uppercase tracking-widest text-brand-orange">Why GRA Energy</p>
+            <p className="text-sm font-semibold uppercase tracking-widest text-brand-orange">
+              Why GRA Energy
+            </p>
             <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl md:text-5xl">
               Built on engineering, driven by trust.
             </h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              From renewable energy to precast concrete engineering, we bring
-              deep specialization and end-to-end execution under a single group.
+              From renewable energy to precast concrete engineering, we bring deep specialization
+              and end-to-end execution under a single group.
             </p>
-            <Link to="/why-choose-us" className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition hover:opacity-90">
+            <Link
+              to="/why-choose-us"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition hover:opacity-90"
+            >
               See what sets us apart <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             {[
               { icon: Zap, t: "Turn-key Delivery", d: "Design, supply, install, commission." },
-              { icon: Leaf, t: "Sustainable by Design", d: "Renewable energy & water-smart systems." },
-              { icon: ShieldCheck, t: "Certified Quality", d: "Industrial-grade materials & standards." },
-              { icon: Boxes, t: "Group Synergy", d: "Two specialized companies, one accountable partner." },
+              {
+                icon: Leaf,
+                t: "Sustainable by Design",
+                d: "Renewable energy & water-smart systems.",
+              },
+              {
+                icon: ShieldCheck,
+                t: "Certified Quality",
+                d: "Industrial-grade materials & standards.",
+              },
+              {
+                icon: Boxes,
+                t: "Group Synergy",
+                d: "Two specialized companies, one accountable partner.",
+              },
             ].map((f) => (
               <div key={f.t} className="rounded-2xl border border-border bg-card p-6">
                 <f.icon className="h-6 w-6 text-brand-orange" />
@@ -184,11 +296,17 @@ function HomePage() {
         <div className="relative overflow-hidden rounded-3xl bg-hero px-8 py-16 text-white md:px-16 md:py-20">
           <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-brand-orange/40 blur-3xl" />
           <div className="relative z-10 max-w-2xl">
-            <h2 className="text-3xl font-extrabold sm:text-4xl md:text-5xl">Have a project in mind?</h2>
+            <h2 className="text-3xl font-extrabold sm:text-4xl md:text-5xl">
+              Have a project in mind?
+            </h2>
             <p className="mt-4 text-lg text-white/80">
-              From solar farms to canal linings, we deliver end-to-end. Let's talk about your requirements.
+              From solar farms to canal linings, we deliver end-to-end. Let's talk about your
+              requirements.
             </p>
-            <Link to="/contact" className="mt-8 inline-flex items-center gap-2 rounded-full bg-flame px-7 py-3.5 text-sm font-semibold shadow-[var(--shadow-glow)] transition hover:scale-[1.02]">
+            <Link
+              to="/contact"
+              className="mt-8 inline-flex items-center gap-2 rounded-full bg-flame px-7 py-3.5 text-sm font-semibold shadow-[var(--shadow-glow)] transition hover:scale-[1.02]"
+            >
               Contact our team <ArrowRight className="h-4 w-4" />
             </Link>
           </div>
@@ -199,9 +317,17 @@ function HomePage() {
 }
 
 function OrgCard({
-  tag, name, href, desc, items, accent,
+  tag,
+  name,
+  href,
+  desc,
+  items,
+  accent,
 }: {
-  tag: string; name: string; href: string; desc: string;
+  tag: string;
+  name: string;
+  href: string;
+  desc: string;
   items: { icon: React.ComponentType<{ className?: string }>; label: string; sub: string }[];
   accent: string;
 }) {
@@ -213,8 +339,13 @@ function OrgCard({
       <p className="mt-3 text-muted-foreground">{desc}</p>
       <ul className="mt-6 space-y-3">
         {items.map((i) => (
-          <li key={i.label} className="flex items-start gap-3 rounded-xl border border-border/70 bg-secondary/30 p-4">
-            <div className={`grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-gradient-to-br ${accent} text-white`}>
+          <li
+            key={i.label}
+            className="flex items-start gap-3 rounded-xl border border-border/70 bg-secondary/30 p-4"
+          >
+            <div
+              className={`grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-gradient-to-br ${accent} text-white`}
+            >
               <i.icon className="h-5 w-5" />
             </div>
             <div className="min-w-0">
@@ -224,7 +355,10 @@ function OrgCard({
           </li>
         ))}
       </ul>
-      <Link to={href} className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary">
+      <Link
+        to={href}
+        className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
+      >
         Visit organization <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
       </Link>
     </div>
