@@ -151,25 +151,25 @@ function HomePage() {
               {
                 img: solarImg,
                 title: "Solar Energy Systems",
-                href: "/sister/gra-energy",
+                href: "/sister/gra-energy/solar",
                 parent: "GRA Energy",
               },
               {
                 img: heisImg,
                 title: "HEIS Irrigation",
-                href: "/sister/gra-energy",
+                href: "/sister/gra-energy/heis",
                 parent: "GRA Energy",
               },
               {
                 img: pcpsImg,
                 title: "PCPS Segments",
-                href: "/sister/geo-resources",
+                href: "/sister/geo-resources/pcps",
                 parent: "Geo Resources",
               },
               {
                 img: laserImg,
                 title: "Laser Land Leveller",
-                href: "/sister/geo-resources",
+                href: "/sister/geo-resources/laser",
                 parent: "Geo Resources",
               },
             ].map((p) => (

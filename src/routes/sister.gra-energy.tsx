@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import solarImg from "@/assets/solar.jpg";
 import heisImg from "@/assets/heis.jpg";
-import { Sun, Droplets, Check, ArrowRight, Home, LayoutGrid, Waves } from "lucide-react";
+import { Sun, Droplets, Check, ArrowRight } from "lucide-react";
 
 export const Route = createFileRoute("/sister/gra-energy")({
   head: () => ({
@@ -24,6 +24,31 @@ export const Route = createFileRoute("/sister/gra-energy")({
   component: GraEnergyPage,
 });
 
+const products = [
+  {
+    to: "/sister/gra-energy/solar",
+    img: solarImg,
+    icon: Sun,
+    accent: "from-brand-orange to-brand-flame",
+    name: "Solar Energy Systems",
+    desc: "On-grid, off-grid, and hybrid solar solutions for homes, farms, and industry — from feasibility to installation and O&M.",
+    points: [
+      "Tier-1 solar plates & inverters",
+      "Rooftop & ground-mount structures",
+      "Full balance of system",
+    ],
+  },
+  {
+    to: "/sister/gra-energy/heis",
+    img: heisImg,
+    icon: Droplets,
+    accent: "from-brand-blue to-brand-teal",
+    name: "HEIS – High-Efficiency Irrigation",
+    desc: "Precision water-delivery systems that cut consumption up to 60% while improving crop yield.",
+    points: ["Drip & sprinkler systems", "Pressure-rated PVC pipes", "Filtration & control heads"],
+  },
+];
+
 function GraEnergyPage() {
   return (
     <>
@@ -37,163 +62,51 @@ function GraEnergyPage() {
             Renewable power and precision irrigation — two product lines engineered to reduce
             operating costs and improve yields.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3 text-sm">
-            <a
-              href="#solar"
-              className="rounded-full border border-white/25 bg-white/10 px-5 py-2 font-semibold backdrop-blur hover:bg-white/20"
-            >
-              Solar Energy Systems
-            </a>
-            <a
-              href="#heis"
-              className="rounded-full border border-white/25 bg-white/10 px-5 py-2 font-semibold backdrop-blur hover:bg-white/20"
-            >
-              HEIS Irrigation
-            </a>
-          </div>
         </div>
       </section>
 
-      {/* SOLAR */}
-      <section id="solar" className="container-x scroll-mt-24 py-20 md:py-28">
-        <div className="grid items-center gap-12 lg:grid-cols-2">
-          <div className="order-2 lg:order-1">
-            <div className="inline-flex items-center gap-2 rounded-full bg-flame px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white">
-              <Sun className="h-3.5 w-3.5" /> Solar Energy Systems
-            </div>
-            <h2 className="mt-4 text-3xl font-extrabold sm:text-4xl md:text-5xl">
-              Clean power, engineered for Pakistan.
-            </h2>
-            <p className="mt-4 text-muted-foreground">
-              <strong>What it is:</strong> complete on-grid, off-grid, and hybrid solar solutions
-              for homes, farms, and industry — from feasibility study and system design to
-              installation, commissioning, and O&amp;M.
-            </p>
-            <p className="mt-3 text-muted-foreground">
-              <strong>Key benefits:</strong> lower electricity bills, protection against grid
-              outages, and a system sized precisely to your load profile using Tier-1 components
-              engineered for Pakistan's climate.
-            </p>
-            <p className="mt-3 text-muted-foreground">
-              <strong>Typical use case:</strong> tube-well and agri-processing units running on
-              hybrid solar to cut diesel costs, plus rooftop residential and commercial
-              installations offsetting grid demand.
-            </p>
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              {[
-                { t: "Solar Plates", d: "Tier-1 mono/PERC modules for maximum yield." },
-                { t: "Inverters", d: "On-grid, off-grid, and hybrid inverters." },
-                { t: "Mounting Structures", d: "Galvanized rooftop & ground-mount frames." },
-                { t: "Balance of System", d: "Cables, MC4s, DBs and protection gear." },
-              ].map((f) => (
-                <div key={f.t} className="rounded-xl border border-border bg-card p-4">
-                  <div className="flex items-center gap-2">
-                    <Check className="h-4 w-4 text-brand-orange" />
-                    <p className="font-bold">{f.t}</p>
-                  </div>
-                  <p className="mt-1 text-sm text-muted-foreground">{f.d}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-          <div className="order-1 lg:order-2">
-            <img
-              src={solarImg}
-              alt="Solar panel installation"
-              width={1280}
-              height={800}
-              loading="lazy"
-              className="rounded-3xl object-cover shadow-[var(--shadow-elegant)]"
-            />
-            <div className="mt-4 grid grid-cols-2 gap-4">
-              {[
-                { i: Home, t: "Rooftop Installations" },
-                { i: LayoutGrid, t: "Ground-Mounted Arrays" },
-              ].map((g) => (
-                <div
-                  key={g.t}
-                  className="rounded-2xl border border-border bg-gradient-to-br from-brand-orange/10 to-brand-flame/10 p-5 text-center"
-                >
-                  <g.i className="mx-auto h-6 w-6 text-brand-orange" />
-                  <p className="mt-2 text-sm font-semibold">{g.t}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* HEIS */}
-      <section id="heis" className="scroll-mt-24 bg-secondary/40 py-20 md:py-28">
-        <div className="container-x">
-          <div className="grid items-center gap-12 lg:grid-cols-2">
-            <div>
+      <section className="container-x py-20 md:py-28">
+        <div className="grid gap-8 lg:grid-cols-2">
+          {products.map((p) => (
+            <div
+              key={p.name}
+              className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm transition hover:shadow-[var(--shadow-elegant)]"
+            >
               <img
-                src={heisImg}
-                alt="HEIS drip irrigation"
+                src={p.img}
+                alt={p.name}
                 width={1280}
                 height={800}
                 loading="lazy"
-                className="rounded-3xl object-cover shadow-[var(--shadow-elegant)]"
+                className="h-56 w-full object-cover"
               />
-              <div className="mt-4 grid grid-cols-2 gap-4">
-                {[
-                  { i: Droplets, t: "Drip in the Field" },
-                  { i: Waves, t: "Sprinkler Close-up" },
-                ].map((g) => (
-                  <div
-                    key={g.t}
-                    className="rounded-2xl border border-border bg-gradient-to-br from-brand-blue/10 to-brand-teal/10 p-5 text-center"
-                  >
-                    <g.i className="mx-auto h-6 w-6 text-brand-teal" />
-                    <p className="mt-2 text-sm font-semibold">{g.t}</p>
-                  </div>
-                ))}
+              <div className="p-8">
+                <div
+                  className={`inline-flex items-center gap-2 rounded-full bg-gradient-to-r ${p.accent} px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white`}
+                >
+                  <p.icon className="h-3.5 w-3.5" /> {p.name}
+                </div>
+                <p className="mt-4 text-muted-foreground">{p.desc}</p>
+                <ul className="mt-5 space-y-2">
+                  {p.points.map((pt) => (
+                    <li key={pt} className="flex items-start gap-2 text-sm text-muted-foreground">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-brand-orange" /> {pt}
+                    </li>
+                  ))}
+                </ul>
+                <Link
+                  to={p.to}
+                  className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
+                >
+                  Explore {p.name} <ArrowRight className="h-4 w-4" />
+                </Link>
               </div>
             </div>
-            <div>
-              <div className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-brand-blue to-brand-teal px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white">
-                <Droplets className="h-3.5 w-3.5" /> HEIS – High-Efficiency Irrigation
-              </div>
-              <h2 className="mt-4 text-3xl font-extrabold sm:text-4xl md:text-5xl">
-                Every drop, engineered.
-              </h2>
-              <p className="mt-4 text-muted-foreground">
-                <strong>What it is:</strong> precision water-delivery systems — drip networks,
-                sprinkler layouts, and pressurized pipe infrastructure — designed, supplied, and
-                installed end-to-end.
-              </p>
-              <p className="mt-3 text-muted-foreground">
-                <strong>Key benefits:</strong> up to 60% lower water consumption, improved crop
-                yield and uniformity, and reduced labor for irrigation management.
-              </p>
-              <p className="mt-3 text-muted-foreground">
-                <strong>Typical use case:</strong> orchards and row-crop farms in water-scarce
-                regions switching from flood irrigation to metered drip or sprinkler systems to
-                stretch every canal or tube-well share.
-              </p>
-              <div className="mt-8 grid gap-4 sm:grid-cols-2">
-                {[
-                  { t: "Drip Systems", d: "Row-crop and orchard drip networks." },
-                  { t: "Sprinkler Systems", d: "Fixed and portable sprinkler layouts." },
-                  { t: "PVC Pipes", d: "Pressure-rated mainlines & sub-mains." },
-                  { t: "Fittings & Filters", d: "Complete filtration and control heads." },
-                ].map((f) => (
-                  <div key={f.t} className="rounded-xl border border-border bg-card p-4">
-                    <div className="flex items-center gap-2">
-                      <Check className="h-4 w-4 text-brand-orange" />
-                      <p className="font-bold">{f.t}</p>
-                    </div>
-                    <p className="mt-1 text-sm text-muted-foreground">{f.d}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
+          ))}
         </div>
       </section>
 
-      <section className="container-x py-16 text-center">
+      <section className="container-x pb-16 text-center">
         <Link
           to="/contact"
           className="inline-flex items-center gap-2 rounded-full bg-flame px-7 py-3.5 text-sm font-semibold text-white shadow-[var(--shadow-glow)]"

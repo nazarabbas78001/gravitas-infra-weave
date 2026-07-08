@@ -44,12 +44,12 @@ export function Footer() {
           <h4 className="mb-4 text-sm font-bold uppercase tracking-wider">GRA Energy</h4>
           <ul className="space-y-2 text-sm text-primary-foreground/75">
             <li>
-              <Link to="/sister/gra-energy" className="hover:text-brand-yellow">
+              <Link to="/sister/gra-energy/solar" className="hover:text-brand-yellow">
                 Solar Energy Systems
               </Link>
             </li>
             <li>
-              <Link to="/sister/gra-energy" className="hover:text-brand-yellow">
+              <Link to="/sister/gra-energy/heis" className="hover:text-brand-yellow">
                 HEIS Irrigation
               </Link>
             </li>
@@ -57,12 +57,12 @@ export function Footer() {
           <h4 className="mb-4 mt-6 text-sm font-bold uppercase tracking-wider">Geo Resources</h4>
           <ul className="space-y-2 text-sm text-primary-foreground/75">
             <li>
-              <Link to="/sister/geo-resources" className="hover:text-brand-yellow">
+              <Link to="/sister/geo-resources/pcps" className="hover:text-brand-yellow">
                 PCPS Segments
               </Link>
             </li>
             <li>
-              <Link to="/sister/geo-resources" className="hover:text-brand-yellow">
+              <Link to="/sister/geo-resources/laser" className="hover:text-brand-yellow">
                 Laser Land Levellers
               </Link>
             </li>

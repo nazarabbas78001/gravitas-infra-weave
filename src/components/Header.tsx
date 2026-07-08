@@ -11,16 +11,16 @@ const orgs: Org[] = [
     name: "GRA Energy",
     to: "/sister/gra-energy",
     items: [
-      { label: "Solar Energy Systems", to: "/sister/gra-energy" },
-      { label: "HEIS – Irrigation Systems", to: "/sister/gra-energy" },
+      { label: "Solar Energy Systems", to: "/sister/gra-energy/solar" },
+      { label: "HEIS – Irrigation Systems", to: "/sister/gra-energy/heis" },
     ],
   },
   {
     name: "Geo Resources Associates",
     to: "/sister/geo-resources",
     items: [
-      { label: "PCPS – Parabolic Segments", to: "/sister/geo-resources" },
-      { label: "Laser Land Levellers", to: "/sister/geo-resources" },
+      { label: "PCPS – Parabolic Segments", to: "/sister/geo-resources/pcps" },
+      { label: "Laser Land Levellers", to: "/sister/geo-resources/laser" },
     ],
   },
 ];

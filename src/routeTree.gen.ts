@@ -16,6 +16,10 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as SisterGraEnergyRouteImport } from './routes/sister.gra-energy'
 import { Route as SisterGeoResourcesRouteImport } from './routes/sister.geo-resources'
+import { Route as SisterGraEnergySolarRouteImport } from './routes/sister.gra-energy_.solar'
+import { Route as SisterGraEnergyHeisRouteImport } from './routes/sister.gra-energy_.heis'
+import { Route as SisterGeoResourcesPcpsRouteImport } from './routes/sister.geo-resources_.pcps'
+import { Route as SisterGeoResourcesLaserRouteImport } from './routes/sister.geo-resources_.laser'
 
 const WhyChooseUsRoute = WhyChooseUsRouteImport.update({
   id: '/why-choose-us',
@@ -52,6 +56,26 @@ const SisterGeoResourcesRoute = SisterGeoResourcesRouteImport.update({
   path: '/sister/geo-resources',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SisterGraEnergySolarRoute = SisterGraEnergySolarRouteImport.update({
+  id: '/sister/gra-energy_/solar',
+  path: '/sister/gra-energy/solar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SisterGraEnergyHeisRoute = SisterGraEnergyHeisRouteImport.update({
+  id: '/sister/gra-energy_/heis',
+  path: '/sister/gra-energy/heis',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SisterGeoResourcesPcpsRoute = SisterGeoResourcesPcpsRouteImport.update({
+  id: '/sister/geo-resources_/pcps',
+  path: '/sister/geo-resources/pcps',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SisterGeoResourcesLaserRoute = SisterGeoResourcesLaserRouteImport.update({
+  id: '/sister/geo-resources_/laser',
+  path: '/sister/geo-resources/laser',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -61,6 +85,10 @@ export interface FileRoutesByFullPath {
   '/why-choose-us': typeof WhyChooseUsRoute
   '/sister/geo-resources': typeof SisterGeoResourcesRoute
   '/sister/gra-energy': typeof SisterGraEnergyRoute
+  '/sister/geo-resources/laser': typeof SisterGeoResourcesLaserRoute
+  '/sister/geo-resources/pcps': typeof SisterGeoResourcesPcpsRoute
+  '/sister/gra-energy/heis': typeof SisterGraEnergyHeisRoute
+  '/sister/gra-energy/solar': typeof SisterGraEnergySolarRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -70,6 +98,10 @@ export interface FileRoutesByTo {
   '/why-choose-us': typeof WhyChooseUsRoute
   '/sister/geo-resources': typeof SisterGeoResourcesRoute
   '/sister/gra-energy': typeof SisterGraEnergyRoute
+  '/sister/geo-resources/laser': typeof SisterGeoResourcesLaserRoute
+  '/sister/geo-resources/pcps': typeof SisterGeoResourcesPcpsRoute
+  '/sister/gra-energy/heis': typeof SisterGraEnergyHeisRoute
+  '/sister/gra-energy/solar': typeof SisterGraEnergySolarRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -80,6 +112,10 @@ export interface FileRoutesById {
   '/why-choose-us': typeof WhyChooseUsRoute
   '/sister/geo-resources': typeof SisterGeoResourcesRoute
   '/sister/gra-energy': typeof SisterGraEnergyRoute
+  '/sister/geo-resources_/laser': typeof SisterGeoResourcesLaserRoute
+  '/sister/geo-resources_/pcps': typeof SisterGeoResourcesPcpsRoute
+  '/sister/gra-energy_/heis': typeof SisterGraEnergyHeisRoute
+  '/sister/gra-energy_/solar': typeof SisterGraEnergySolarRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -91,6 +127,10 @@ export interface FileRouteTypes {
     | '/why-choose-us'
     | '/sister/geo-resources'
     | '/sister/gra-energy'
+    | '/sister/geo-resources/laser'
+    | '/sister/geo-resources/pcps'
+    | '/sister/gra-energy/heis'
+    | '/sister/gra-energy/solar'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -100,6 +140,10 @@ export interface FileRouteTypes {
     | '/why-choose-us'
     | '/sister/geo-resources'
     | '/sister/gra-energy'
+    | '/sister/geo-resources/laser'
+    | '/sister/geo-resources/pcps'
+    | '/sister/gra-energy/heis'
+    | '/sister/gra-energy/solar'
   id:
     | '__root__'
     | '/'
@@ -109,6 +153,10 @@ export interface FileRouteTypes {
     | '/why-choose-us'
     | '/sister/geo-resources'
     | '/sister/gra-energy'
+    | '/sister/geo-resources_/laser'
+    | '/sister/geo-resources_/pcps'
+    | '/sister/gra-energy_/heis'
+    | '/sister/gra-energy_/solar'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -119,6 +167,10 @@ export interface RootRouteChildren {
   WhyChooseUsRoute: typeof WhyChooseUsRoute
   SisterGeoResourcesRoute: typeof SisterGeoResourcesRoute
   SisterGraEnergyRoute: typeof SisterGraEnergyRoute
+  SisterGeoResourcesLaserRoute: typeof SisterGeoResourcesLaserRoute
+  SisterGeoResourcesPcpsRoute: typeof SisterGeoResourcesPcpsRoute
+  SisterGraEnergyHeisRoute: typeof SisterGraEnergyHeisRoute
+  SisterGraEnergySolarRoute: typeof SisterGraEnergySolarRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -172,6 +224,34 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SisterGeoResourcesRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sister/gra-energy_/solar': {
+      id: '/sister/gra-energy_/solar'
+      path: '/sister/gra-energy/solar'
+      fullPath: '/sister/gra-energy/solar'
+      preLoaderRoute: typeof SisterGraEnergySolarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sister/gra-energy_/heis': {
+      id: '/sister/gra-energy_/heis'
+      path: '/sister/gra-energy/heis'
+      fullPath: '/sister/gra-energy/heis'
+      preLoaderRoute: typeof SisterGraEnergyHeisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sister/geo-resources_/pcps': {
+      id: '/sister/geo-resources_/pcps'
+      path: '/sister/geo-resources/pcps'
+      fullPath: '/sister/geo-resources/pcps'
+      preLoaderRoute: typeof SisterGeoResourcesPcpsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sister/geo-resources_/laser': {
+      id: '/sister/geo-resources_/laser'
+      path: '/sister/geo-resources/laser'
+      fullPath: '/sister/geo-resources/laser'
+      preLoaderRoute: typeof SisterGeoResourcesLaserRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -183,6 +263,10 @@ const rootRouteChildren: RootRouteChildren = {
   WhyChooseUsRoute: WhyChooseUsRoute,
   SisterGeoResourcesRoute: SisterGeoResourcesRoute,
   SisterGraEnergyRoute: SisterGraEnergyRoute,
+  SisterGeoResourcesLaserRoute: SisterGeoResourcesLaserRoute,
+  SisterGeoResourcesPcpsRoute: SisterGeoResourcesPcpsRoute,
+  SisterGraEnergyHeisRoute: SisterGraEnergyHeisRoute,
+  SisterGraEnergySolarRoute: SisterGraEnergySolarRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
