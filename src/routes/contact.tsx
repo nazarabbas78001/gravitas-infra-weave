@@ -5,13 +5,13 @@ import { Mail, MapPin, Phone, Send, CheckCircle2, Building2, Clock } from "lucid
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — GRA Energy Private Limited" },
+      { title: "Contact — GRA Group of Companies" },
       {
         name: "description",
         content:
-          "Get in touch with GRA Energy Private Limited for solar, irrigation, precast, and laser land levelling quotes.",
+          "Get in touch with GRA Group of Companies for solar, irrigation, precast, and laser land levelling quotes.",
       },
-      { property: "og:title", content: "Contact GRA Energy" },
+      { property: "og:title", content: "Contact GRA Group of Companies" },
       {
         property: "og:description",
         content: "Reach our team by phone, email, or the contact form.",
@@ -33,7 +33,7 @@ function ContactPage() {
     const body = encodeURIComponent(
       `Name: ${data.get("name")}\nEmail: ${data.get("email")}\nPhone: ${data.get("phone")}\nInterest: ${data.get("interest")}\n\n${data.get("message")}`,
     );
-    window.location.href = `mailto:info@graenergypk.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:nazarfajar@yahoo.com?subject=${subject}&body=${body}`;
     setSent(true);
   }
 
@@ -64,7 +64,9 @@ function ContactPage() {
                 </span>
                 <div>
                   <p className="font-bold">Head Office</p>
-                  <p className="text-sm text-muted-foreground">Lahore, Punjab, Pakistan</p>
+                  <p className="text-sm text-muted-foreground">
+                    GRA ENERGY, Main Karmanwala Bypass, Gateway Mall, Gate # 4 near KFC Okara.
+                  </p>
                 </div>
               </li>
               <li className="flex gap-4">
@@ -74,10 +76,10 @@ function ContactPage() {
                 <div>
                   <p className="font-bold">Phone</p>
                   <a
-                    href="tel:+920000000000"
+                    href="tel:+923006952881"
                     className="text-sm text-muted-foreground hover:text-primary"
                   >
-                    +92 300 000 0000
+                    +92 300 6952881
                   </a>
                 </div>
               </li>
@@ -88,10 +90,10 @@ function ContactPage() {
                 <div>
                   <p className="font-bold">Email</p>
                   <a
-                    href="mailto:info@graenergypk.com"
+                    href="mailto:nazarfajar@yahoo.com"
                     className="text-sm text-muted-foreground hover:text-primary"
                   >
-                    info@graenergypk.com
+                    nazarfajar@yahoo.com
                   </a>
                 </div>
               </li>
@@ -99,8 +101,8 @@ function ContactPage() {
 
             <div className="mt-8 overflow-hidden rounded-2xl border border-border shadow-sm">
               <iframe
-                title="GRA Energy location"
-                src="https://www.google.com/maps?q=Lahore,Pakistan&output=embed"
+                title="GRA Group of Companies location"
+                src="https://www.google.com/maps?q=Main+Karmanwala+Bypass%2C+Gateway+Mall%2C+Okara&output=embed"
                 loading="lazy"
                 className="h-72 w-full"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -136,8 +138,8 @@ function ContactPage() {
                 </h3>
                 <p className="mt-2 text-sm text-muted-foreground">
                   If nothing opened, please email{" "}
-                  <a className="text-primary underline" href="mailto:info@graenergypk.com">
-                    info@graenergypk.com
+                  <a className="text-primary underline" href="mailto:nazarfajar@yahoo.com">
+                    nazarfajar@yahoo.com
                   </a>{" "}
                   directly.
                 </p>

@@ -33,7 +33,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur-lg">
       <div className="container-x flex h-18 items-center justify-between py-3">
-        <Link to="/" className="shrink-0" aria-label="GRA Energy home">
+        <Link to="/" className="shrink-0" aria-label="GRA Group of Companies home">
           <Logo />
         </Link>
 

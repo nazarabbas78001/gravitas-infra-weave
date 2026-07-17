@@ -25,6 +25,7 @@ const products = [
   {
     to: "/sister/geo-resources/pcps",
     img: pcpsImg,
+    contain: true,
     icon: Boxes,
     accent: "from-brand-blue to-brand-teal",
     name: "PCPS – Parabolic Segments",
@@ -67,14 +68,16 @@ function GeoResourcesPage() {
               key={p.name}
               className="overflow-hidden rounded-3xl border border-border bg-card shadow-sm transition hover:shadow-[var(--shadow-elegant)]"
             >
-              <img
-                src={p.img}
-                alt={p.name}
-                width={1280}
-                height={800}
-                loading="lazy"
-                className="h-56 w-full object-cover"
-              />
+              <div className={p.contain ? "h-56 w-full bg-white p-6" : "h-56 w-full"}>
+                <img
+                  src={p.img}
+                  alt={p.name}
+                  width={1280}
+                  height={800}
+                  loading="lazy"
+                  className={p.contain ? "h-full w-full object-contain" : "h-full w-full object-cover"}
+                />
+              </div>
               <div className="p-8">
                 <div
                   className={`inline-flex items-center gap-2 rounded-full bg-gradient-to-r ${p.accent} px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white`}

@@ -27,10 +27,10 @@ export function Logo({ className = "", light = false }: { className?: string; li
       </div>
       <div className="flex flex-col leading-none">
         <span className={`font-display text-base font-extrabold tracking-tight ${light ? "text-white" : "text-brand-teal"}`}>
-          GRA ENERGY
+          GRA GROUP
         </span>
         <span className={`text-[10px] font-semibold uppercase tracking-[0.18em] ${light ? "text-white/70" : "text-muted-foreground"}`}>
-          Private Limited
+          Of Companies
         </span>
       </div>
     </div>

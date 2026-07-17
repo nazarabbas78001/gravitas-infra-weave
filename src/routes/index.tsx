@@ -19,13 +19,13 @@ import {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "GRA Energy Private Limited — Powering Pakistan's Future" },
+      { title: "GRA Group of Companies — Powering Pakistan's Future" },
       {
         name: "description",
         content:
-          "Solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and laser land levellers by GRA Energy Private Limited.",
+          "Solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and laser land levellers by GRA Group of Companies.",
       },
-      { property: "og:title", content: "GRA Energy Private Limited" },
+      { property: "og:title", content: "GRA Group of Companies" },
       {
         property: "og:description",
         content: "Solar, irrigation and precast infrastructure engineered for Pakistan.",
@@ -62,7 +62,7 @@ function HomePage() {
               Powering growth from <span className="text-gradient-flame">soil to sun</span>.
             </h1>
             <p className="mt-6 max-w-2xl text-lg text-white/80">
-              GRA Energy Private Limited is a diversified engineering group delivering solar
+              GRA Group of Companies is a diversified engineering group delivering solar
               systems, precision irrigation, and precast infrastructure through its sister
               organizations across Pakistan.
             </p>
@@ -109,7 +109,7 @@ function HomePage() {
             <span className="text-gradient-brand">One shared mission.</span>
           </h2>
           <p className="mt-4 text-lg text-muted-foreground">
-            Under the GRA Energy umbrella, each company specializes in a distinct product family —
+            Under the GRA Group of Companies umbrella, each company specializes in a distinct product family —
             together powering agriculture, homes, and infrastructure.
           </p>
         </div>
@@ -165,6 +165,7 @@ function HomePage() {
                 title: "PCPS Segments",
                 href: "/sister/geo-resources/pcps",
                 parent: "Geo Resources",
+                contain: true,
               },
               {
                 img: laserImg,
@@ -178,12 +179,14 @@ function HomePage() {
                 to={p.href}
                 className="group overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition hover:shadow-[var(--shadow-elegant)]"
               >
-                <div className="aspect-[4/3] overflow-hidden">
+                <div
+                  className={`aspect-[4/3] overflow-hidden ${p.contain ? "bg-white p-6" : ""}`}
+                >
                   <img
                     src={p.img}
                     alt={p.title}
                     loading="lazy"
-                    className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                    className={`h-full w-full transition duration-700 group-hover:scale-105 ${p.contain ? "object-contain" : "object-cover"}`}
                   />
                 </div>
                 <div className="p-5">
@@ -246,7 +249,7 @@ function HomePage() {
         <div className="grid gap-12 lg:grid-cols-2">
           <div>
             <p className="text-sm font-semibold uppercase tracking-widest text-brand-orange">
-              Why GRA Energy
+              Why GRA Group of Companies
             </p>
             <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl md:text-5xl">
               Built on engineering, driven by trust.

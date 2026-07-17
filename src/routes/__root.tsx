@@ -79,21 +79,21 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "GRA Energy Private Limited — Solar, Irrigation & Infrastructure" },
+      { title: "GRA Group of Companies — Solar, Irrigation & Infrastructure" },
       {
         name: "description",
         content:
-          "GRA Energy Private Limited delivers solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and laser land levellers across Pakistan.",
+          "GRA Group of Companies delivers solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and laser land levellers across Pakistan.",
       },
-      { name: "author", content: "GRA Energy Private Limited" },
-      { property: "og:title", content: "GRA Energy Private Limited" },
+      { name: "author", content: "GRA Group of Companies" },
+      { property: "og:title", content: "GRA Group of Companies" },
       {
         property: "og:description",
         content:
           "Solar energy, precision irrigation, and precast infrastructure engineered for Pakistan's growth.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:site_name", content: "GRA Energy Private Limited" },
+      { property: "og:site_name", content: "GRA Group of Companies" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

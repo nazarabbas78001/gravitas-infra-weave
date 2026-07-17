@@ -14,7 +14,7 @@ import {
 const milestones = [
   {
     y: "2010",
-    t: "GRA Energy founded",
+    t: "GRA Group of Companies founded",
     d: "Started as a single engineering venture focused on solar feasibility and installation.",
   },
   {
@@ -42,13 +42,13 @@ const milestones = [
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About Us — GRA Energy Private Limited" },
+      { title: "About Us — GRA Group of Companies" },
       {
         name: "description",
         content:
-          "Learn about GRA Energy Private Limited, our history, mission, and the two sister organizations powering Pakistan's energy and infrastructure future.",
+          "Learn about GRA Group of Companies, our history, mission, and the two sister organizations powering Pakistan's energy and infrastructure future.",
       },
-      { property: "og:title", content: "About GRA Energy Private Limited" },
+      { property: "og:title", content: "About GRA Group of Companies" },
       {
         property: "og:description",
         content: "Our history, mission and team behind Pakistan's energy and infrastructure group.",
@@ -72,7 +72,7 @@ function AboutPage() {
             Engineering a <span className="text-gradient-flame">brighter tomorrow</span>.
           </h1>
           <p className="mt-6 max-w-3xl text-lg text-white/80">
-            GRA Energy Private Limited is a diversified engineering group operating two specialized
+            GRA Group of Companies is a diversified engineering group operating two specialized
             sister organizations serving Pakistan's energy, agriculture, and infrastructure sectors.
           </p>
         </div>
@@ -91,8 +91,8 @@ function AboutPage() {
           <div>
             <h2 className="text-3xl font-extrabold sm:text-4xl">Our story</h2>
             <p className="mt-4 text-muted-foreground">
-              Founded with a vision to bridge Pakistan's energy and infrastructure gap, GRA Energy
-              has grown from a single engineering venture into a multi-disciplinary group. Today,
+              Founded with a vision to bridge Pakistan's energy and infrastructure gap, GRA Group
+              of Companies has grown from a single engineering venture into a multi-disciplinary group. Today,
               through <strong>GRA Energy</strong> and <strong>Geo Resources Associates</strong>, we
               deliver renewable power, precision irrigation, precast infrastructure, and
               land-development equipment to clients nationwide.

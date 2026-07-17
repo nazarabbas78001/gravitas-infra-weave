@@ -73,21 +73,21 @@ export function Footer() {
           <h4 className="mb-4 text-sm font-bold uppercase tracking-wider">Contact</h4>
           <ul className="space-y-3 text-sm text-primary-foreground/80">
             <li className="flex gap-2">
-              <MapPin className="h-4 w-4 shrink-0 mt-0.5 text-brand-yellow" /> Lahore, Punjab,
-              Pakistan
+              <MapPin className="h-4 w-4 shrink-0 mt-0.5 text-brand-yellow" /> GRA ENERGY, Main
+              Karmanwala Bypass, Gateway Mall, Gate # 4 near KFC Okara.
             </li>
             <li className="flex gap-2">
-              <Phone className="h-4 w-4 shrink-0 mt-0.5 text-brand-yellow" /> +92 300 000 0000
+              <Phone className="h-4 w-4 shrink-0 mt-0.5 text-brand-yellow" /> +92 300 6952881
             </li>
             <li className="flex gap-2">
-              <Mail className="h-4 w-4 shrink-0 mt-0.5 text-brand-yellow" /> info@graenergypk.com
+              <Mail className="h-4 w-4 shrink-0 mt-0.5 text-brand-yellow" /> nazarfajar@yahoo.com
             </li>
           </ul>
         </div>
       </div>
       <div className="border-t border-white/10">
         <div className="container-x flex flex-col items-center justify-between gap-2 py-5 text-xs text-primary-foreground/60 sm:flex-row">
-          <p>© {new Date().getFullYear()} GRA Energy Private Limited. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} GRA Group of Companies. All rights reserved.</p>
           <p>Energy · Irrigation · Infrastructure</p>
         </div>
       </div>

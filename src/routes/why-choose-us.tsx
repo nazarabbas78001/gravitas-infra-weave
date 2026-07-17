@@ -16,13 +16,13 @@ import {
 export const Route = createFileRoute("/why-choose-us")({
   head: () => ({
     meta: [
-      { title: "Why Choose Us — GRA Energy Private Limited" },
+      { title: "Why Choose Us — GRA Group of Companies" },
       {
         name: "description",
         content:
-          "Discover why clients across Pakistan choose GRA Energy for solar, irrigation, precast, and land-development solutions.",
+          "Discover why clients across Pakistan choose GRA Group of Companies for solar, irrigation, precast, and land-development solutions.",
       },
-      { property: "og:title", content: "Why Choose GRA Energy" },
+      { property: "og:title", content: "Why Choose GRA Group of Companies" },
       {
         property: "og:description",
         content:
@@ -90,7 +90,7 @@ function WhyPage() {
             Engineering trust across <span className="text-gradient-flame">every project.</span>
           </h1>
           <p className="mt-6 max-w-3xl text-lg text-white/80">
-            Clients choose GRA Energy for the same reasons — clarity, capability, and consistent
+            Clients choose GRA Group of Companies for the same reasons — clarity, capability, and consistent
             delivery across every product line we offer.
           </p>
         </div>
