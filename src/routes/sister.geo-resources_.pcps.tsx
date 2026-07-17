@@ -125,13 +125,13 @@ function PcpsPage() {
             <p className="text-xs font-semibold uppercase tracking-widest text-brand-orange">
               Also from Geo Resources Associates
             </p>
-            <p className="mt-1 font-bold">Laser Land Levellers</p>
+            <p className="mt-1 font-bold">Agriculture Machineries</p>
           </div>
           <Link
             to="/sister/geo-resources/laser"
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
           >
-            View Laser Land Levellers <ArrowRight className="h-4 w-4" />
+            View Agriculture Machineries <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </section>

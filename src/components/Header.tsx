@@ -20,7 +20,7 @@ const orgs: Org[] = [
     to: "/sister/geo-resources",
     items: [
       { label: "PCPS – Parabolic Segments", to: "/sister/geo-resources/pcps" },
-      { label: "Laser Land Levellers", to: "/sister/geo-resources/laser" },
+      { label: "Agriculture Machineries", to: "/sister/geo-resources/laser" },
     ],
   },
 ];

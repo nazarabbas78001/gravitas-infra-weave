@@ -9,7 +9,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Get in touch with GRA Group of Companies for solar, irrigation, precast, and laser land levelling quotes.",
+          "Get in touch with GRA Group of Companies for solar, irrigation, precast, and agriculture machinery quotes.",
       },
       { property: "og:title", content: "Contact GRA Group of Companies" },
       {
@@ -162,7 +162,7 @@ function ContactPage() {
                       <option value="Solar Energy Systems">Solar Energy Systems</option>
                       <option value="HEIS Irrigation">HEIS Irrigation</option>
                       <option value="PCPS Segments">PCPS Segments</option>
-                      <option value="Laser Land Leveller">Laser Land Leveller</option>
+                      <option value="Agriculture Machineries">Agriculture Machineries</option>
                       <option value="General enquiry">General enquiry</option>
                     </select>
                   </div>

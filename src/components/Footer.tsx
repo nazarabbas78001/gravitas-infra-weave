@@ -63,7 +63,7 @@ export function Footer() {
             </li>
             <li>
               <Link to="/sister/geo-resources/laser" className="hover:text-brand-yellow">
-                Laser Land Levellers
+                Agriculture Machineries
               </Link>
             </li>
           </ul>

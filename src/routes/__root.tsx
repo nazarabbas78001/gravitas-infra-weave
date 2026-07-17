@@ -83,7 +83,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "GRA Group of Companies delivers solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and laser land levellers across Pakistan.",
+          "GRA Group of Companies delivers solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and agriculture machineries across Pakistan.",
       },
       { name: "author", content: "GRA Group of Companies" },
       { property: "og:title", content: "GRA Group of Companies" },

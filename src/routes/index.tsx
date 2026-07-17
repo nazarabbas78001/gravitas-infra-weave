@@ -23,7 +23,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and laser land levellers by GRA Group of Companies.",
+          "Solar energy systems, high-efficiency irrigation, precast concrete parabolic segments, and agriculture machineries by GRA Group of Companies.",
       },
       { property: "og:title", content: "GRA Group of Companies" },
       {
@@ -133,7 +133,7 @@ function HomePage() {
             desc="Precast concrete infrastructure and precision agri-machinery built to industrial standards."
             items={[
               { icon: Boxes, label: "PCPS Segments", sub: "Precast Parabolic · Sizes 2–7 ft" },
-              { icon: Ruler, label: "Laser Land Levellers", sub: "Transmitter · Receiver" },
+              { icon: Ruler, label: "Agriculture Machineries", sub: "Transmitter · Receiver" },
             ]}
             accent="from-brand-blue to-brand-teal"
           />
@@ -169,7 +169,7 @@ function HomePage() {
               },
               {
                 img: laserImg,
-                title: "Laser Land Leveller",
+                title: "Agriculture Machineries",
                 href: "/sister/geo-resources/laser",
                 parent: "Geo Resources",
               },

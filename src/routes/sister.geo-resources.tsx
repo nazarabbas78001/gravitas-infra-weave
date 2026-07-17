@@ -6,14 +6,14 @@ import { Boxes, Ruler, Check, ArrowRight } from "lucide-react";
 export const Route = createFileRoute("/sister/geo-resources")({
   head: () => ({
     meta: [
-      { title: "Geo Resources Associates — PCPS & Laser Land Levellers" },
+      { title: "Geo Resources Associates — PCPS & Agriculture Machineries" },
       {
         name: "description",
         content:
-          "Geo Resources Associates supplies Precast Concrete Parabolic Segments (2–7 ft) and laser land levellers with transmitter and receiver units.",
+          "Geo Resources Associates supplies Precast Concrete Parabolic Segments (2–7 ft) and agriculture machineries with transmitter and receiver units.",
       },
       { property: "og:title", content: "Geo Resources Associates" },
-      { property: "og:description", content: "PCPS segments and laser land levelling equipment." },
+      { property: "og:description", content: "PCPS segments and agriculture machineries." },
       { property: "og:url", content: "/sister/geo-resources" },
     ],
     links: [{ rel: "canonical", href: "/sister/geo-resources" }],
@@ -37,7 +37,7 @@ const products = [
     img: laserImg,
     icon: Ruler,
     accent: "from-brand-orange to-brand-flame",
-    name: "Laser Land Levellers",
+    name: "Agriculture Machineries",
     desc: "Tractor-mounted laser levellers deliver sub-centimetre accuracy — saving water and improving yields on every acre.",
     points: ["Rotating transmitter beacon", "Mast-mounted receiver", "Up to 30% water saving"],
   },
@@ -109,7 +109,7 @@ function GeoResourcesPage() {
           to="/contact"
           className="inline-flex items-center gap-2 rounded-full bg-flame px-7 py-3.5 text-sm font-semibold text-white shadow-[var(--shadow-glow)]"
         >
-          Get pricing for PCPS or Laser Levellers <ArrowRight className="h-4 w-4" />
+          Get pricing for PCPS or Agriculture Machineries <ArrowRight className="h-4 w-4" />
         </Link>
       </section>
     </>

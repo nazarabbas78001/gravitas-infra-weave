@@ -5,13 +5,13 @@ import { Ruler, Check, ArrowRight, Radio, Crosshair } from "lucide-react";
 export const Route = createFileRoute("/sister/geo-resources_/laser")({
   head: () => ({
     meta: [
-      { title: "Laser Land Levellers — Geo Resources Associates" },
+      { title: "Agriculture Machineries — Geo Resources Associates" },
       {
         name: "description",
         content:
           "Tractor-mounted laser land levellers with transmitter and receiver units, delivering sub-centimetre accuracy and up to 30% water savings.",
       },
-      { property: "og:title", content: "Laser Land Levellers — Geo Resources Associates" },
+      { property: "og:title", content: "Agriculture Machineries — Geo Resources Associates" },
       {
         property: "og:description",
         content: "Precision land-levelling equipment for modern farms.",
@@ -32,7 +32,7 @@ function LaserPage() {
             Geo Resources Associates — Product Line
           </p>
           <h1 className="mt-3 text-4xl font-extrabold sm:text-5xl md:text-6xl">
-            Laser Land Levellers
+            Agriculture Machineries
           </h1>
           <p className="mt-5 max-w-3xl text-lg text-white/80">
             Perfectly flat, precisely levelled — sub-centimetre accuracy that saves water and
@@ -69,7 +69,7 @@ function LaserPage() {
           </div>
           <div>
             <div className="inline-flex items-center gap-2 rounded-full bg-flame px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-white">
-              <Ruler className="h-3.5 w-3.5" /> Laser Land Levellers
+              <Ruler className="h-3.5 w-3.5" /> Agriculture Machineries
             </div>
             <h2 className="mt-4 text-3xl font-extrabold sm:text-4xl md:text-5xl">
               Perfectly flat, precisely levelled.
@@ -138,7 +138,7 @@ function LaserPage() {
           to="/contact"
           className="inline-flex items-center gap-2 rounded-full bg-flame px-7 py-3.5 text-sm font-semibold text-white shadow-[var(--shadow-glow)]"
         >
-          Get pricing for Laser Levellers <ArrowRight className="h-4 w-4" />
+          Get pricing for Agriculture Machineries <ArrowRight className="h-4 w-4" />
         </Link>
       </section>
     </>

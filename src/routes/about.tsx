@@ -223,7 +223,7 @@ function AboutPage() {
               </p>
               <h3 className="mt-2 text-xl font-extrabold">Geo Resources Associates</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                PCPS Segments · Laser Land Levellers
+                PCPS Segments · Agriculture Machineries
               </p>
             </Link>
           </div>
