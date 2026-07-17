@@ -31,8 +31,8 @@ export function Header() {
   const [mobileOrg, setMobileOrg] = useState<string | null>(null);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur-lg">
-      <div className="container-x flex h-18 items-center justify-between py-3">
+    <header className="absolute inset-x-0 top-0 z-50 px-4 pt-3 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-18 max-w-6xl items-center justify-between rounded-2xl border border-border/60 bg-background/85 px-5 py-3 shadow-sm backdrop-blur-lg sm:px-6">
         <Link to="/" className="shrink-0" aria-label="GRA Group of Companies home">
           <Logo />
         </Link>
@@ -94,8 +94,8 @@ export function Header() {
 
       {/* Mobile */}
       {open && (
-        <div className="border-t border-border bg-background lg:hidden">
-          <div className="container-x space-y-1 py-4">
+        <div className="mx-auto mt-2 max-w-6xl rounded-2xl border border-border bg-background shadow-lg lg:hidden">
+          <div className="space-y-1 px-4 py-4">
             <MobileLink to="/" onClick={() => setOpen(false)}>
               Home
             </MobileLink>

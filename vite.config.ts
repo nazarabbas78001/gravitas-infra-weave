@@ -12,4 +12,9 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // This site is deployed on Vercel, not Cloudflare — override the plugin's
+  // cloudflare-module default so the server builds as a Vercel Function.
+  nitro: {
+    preset: "vercel",
+  },
 });
