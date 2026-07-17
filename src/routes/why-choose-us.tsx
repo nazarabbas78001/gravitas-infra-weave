@@ -82,7 +82,7 @@ function WhyPage() {
   return (
     <>
       <section className="bg-hero text-white">
-        <div className="container-x py-20 md:py-28">
+        <div className="container-x pb-20 pt-36 md:pb-28 md:pt-40">
           <p className="text-sm font-semibold uppercase tracking-widest text-brand-yellow">
             Why Choose Us
           </p>

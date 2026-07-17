@@ -52,7 +52,7 @@ function HomePage() {
           style={{ animationDelay: "2s" }}
         />
 
-        <div className="container-x relative z-10 grid gap-10 py-24 md:py-36 lg:grid-cols-12">
+        <div className="container-x relative z-10 grid gap-10 pb-24 pt-36 md:pb-36 md:pt-44 lg:grid-cols-12">
           <div className="lg:col-span-8">
             <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider backdrop-blur">
               <span className="h-1.5 w-1.5 rounded-full bg-brand-yellow" />

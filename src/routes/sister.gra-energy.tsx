@@ -53,7 +53,7 @@ function GraEnergyPage() {
   return (
     <>
       <section className="bg-hero text-white">
-        <div className="container-x py-20 md:py-24">
+        <div className="container-x pb-20 pt-36 md:pb-24 md:pt-40">
           <p className="text-sm font-semibold uppercase tracking-widest text-brand-yellow">
             Sister Organization
           </p>
