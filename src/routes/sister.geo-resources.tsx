@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import pcpsImg from "@/assets/pcps.jpg";
-import laserImg from "@/assets/laser-leveller.jpg";
+import agriMachineryImg from "@/assets/agri-machinery.jpg";
 import { Boxes, Ruler, Check, ArrowRight } from "lucide-react";
 
 export const Route = createFileRoute("/sister/geo-resources")({
@@ -34,11 +34,11 @@ const products = [
   },
   {
     to: "/sister/geo-resources/laser",
-    img: laserImg,
+    img: agriMachineryImg,
     icon: Ruler,
     accent: "from-brand-orange to-brand-flame",
     name: "Agriculture Machineries",
-    desc: "Tractor-mounted laser levellers deliver sub-centimetre accuracy — saving water and improving yields on every acre.",
+    desc: "Precision farm machinery — including laser land levellers — engineered to boost efficiency and yield on every acre.",
     points: ["Rotating transmitter beacon", "Mast-mounted receiver", "Up to 30% water saving"],
   },
 ];

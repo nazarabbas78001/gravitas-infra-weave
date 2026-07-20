@@ -3,7 +3,7 @@ import heroImg from "@/assets/hero-energy.jpg";
 import solarImg from "@/assets/solar.jpg";
 import heisImg from "@/assets/heis.jpg";
 import pcpsImg from "@/assets/pcps.jpg";
-import laserImg from "@/assets/laser-leveller.jpg";
+import agriMachineryImg from "@/assets/agri-machinery.jpg";
 import {
   ArrowRight,
   Sun,
@@ -122,7 +122,11 @@ function HomePage() {
             desc="Renewable energy and high-efficiency irrigation systems for farms, industry, and homes."
             items={[
               { icon: Sun, label: "Solar Energy Systems", sub: "Plates · Inverters · Structures" },
-              { icon: Droplets, label: "HEIS Irrigation", sub: "Drip · Sprinkler · PVC Pipes" },
+              {
+                icon: Droplets,
+                label: "High Efficiency Irrigation System (HEIS)",
+                sub: "Drip · Sprinkler · PVC Pipes",
+              },
             ]}
             accent="from-brand-orange to-brand-flame"
           />
@@ -132,7 +136,11 @@ function HomePage() {
             href="/sister/geo-resources"
             desc="Precast concrete infrastructure and precision agri-machinery built to industrial standards."
             items={[
-              { icon: Boxes, label: "PCPS Segments", sub: "Precast Parabolic · Sizes 2–7 ft" },
+              {
+                icon: Boxes,
+                label: "Precast Concrete Parabolic Segments (PCPS)",
+                sub: "Precast Parabolic · Sizes 2–7 ft",
+              },
               { icon: Ruler, label: "Agriculture Machineries", sub: "Transmitter · Receiver" },
             ]}
             accent="from-brand-blue to-brand-teal"
@@ -156,19 +164,19 @@ function HomePage() {
               },
               {
                 img: heisImg,
-                title: "HEIS Irrigation",
+                title: "High Efficiency Irrigation System (HEIS)",
                 href: "/sister/gra-energy/heis",
                 parent: "GRA Energy",
               },
               {
                 img: pcpsImg,
-                title: "PCPS Segments",
+                title: "Precast Concrete Parabolic Segments (PCPS)",
                 href: "/sister/geo-resources/pcps",
                 parent: "Geo Resources",
                 contain: true,
               },
               {
-                img: laserImg,
+                img: agriMachineryImg,
                 title: "Agriculture Machineries",
                 href: "/sister/geo-resources/laser",
                 parent: "Geo Resources",
