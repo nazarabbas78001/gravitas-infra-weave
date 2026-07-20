@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Facebook, Mail, MapPin, Phone } from "lucide-react";
 import { Logo } from "./Logo";
 
 export function Footer() {
@@ -81,6 +81,16 @@ export function Footer() {
             </li>
             <li className="flex gap-2">
               <Mail className="h-4 w-4 shrink-0 mt-0.5 text-brand-yellow" /> nazarfajar@yahoo.com
+            </li>
+            <li>
+              <a
+                href="https://www.facebook.com/share/1LmWxgSEUC/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-brand-yellow"
+              >
+                <Facebook className="h-4 w-4 shrink-0 text-brand-yellow" /> Facebook
+              </a>
             </li>
           </ul>
         </div>

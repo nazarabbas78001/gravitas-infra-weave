@@ -9,7 +9,41 @@ import {
   Sprout,
   ClipboardCheck,
   CalendarDays,
+  Mail,
+  Phone,
+  Facebook,
+  Sun,
+  Droplets,
+  Boxes,
+  Ruler,
 } from "lucide-react";
+
+const founderHighlights = [
+  {
+    icon: Ruler,
+    t: "Agriculture Machineries",
+    d: "Advanced laser land levellers and precision farming equipment for perfect land levelling, less water wastage, and higher crop yield.",
+    href: "/sister/geo-resources/laser",
+  },
+  {
+    icon: Droplets,
+    t: "High Efficiency Irrigation Systems (HEIS)",
+    d: "Drip irrigation and sprinkler systems for optimal water usage and better crop health, even in water-scarce areas.",
+    href: "/sister/gra-energy/heis",
+  },
+  {
+    icon: Boxes,
+    t: "Precast Concrete Parabolic Segments (PCPS)",
+    d: "High-strength canal lining segments that reduce water seepage and ensure efficient flow in irrigation networks.",
+    href: "/sister/geo-resources/pcps",
+  },
+  {
+    icon: Sun,
+    t: "Solar Energy Solutions",
+    d: "Solar tubewells, power systems, and panels that cut electricity costs and ensure uninterrupted water supply.",
+    href: "/sister/gra-energy/solar",
+  },
+];
 
 const milestones = [
   {
@@ -172,6 +206,91 @@ function AboutPage() {
                 <p className="mt-1 text-xs text-white/70">{c.d}</p>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* LEADERSHIP */}
+      <section className="container-x pb-20">
+        <div className="max-w-2xl">
+          <p className="text-sm font-semibold uppercase tracking-widest text-brand-orange">
+            Leadership
+          </p>
+          <h2 className="mt-3 text-3xl font-extrabold sm:text-4xl">A message from our founder.</h2>
+        </div>
+
+        <div className="mt-10 grid gap-8 lg:grid-cols-[320px_1fr] lg:gap-12">
+          <div className="h-fit rounded-3xl border border-border bg-card p-8 text-center lg:text-left">
+            <div className="mx-auto grid h-24 w-24 place-items-center rounded-full bg-gradient-to-br from-brand-orange to-brand-flame text-2xl font-extrabold text-white lg:mx-0">
+              NA
+            </div>
+            <h3 className="mt-5 text-xl font-extrabold">Nazar Abbas</h3>
+            <p className="mt-1 text-sm font-semibold text-brand-teal">CEO &amp; Founder</p>
+            <p className="text-sm text-muted-foreground">
+              GRA Energy &amp; Geo Resources Associates
+            </p>
+            <div className="mt-5 flex flex-col items-center gap-2.5 text-sm text-muted-foreground lg:items-start">
+              <a
+                href="mailto:nazarfajar@yahoo.com"
+                className="flex items-center gap-2 hover:text-primary"
+              >
+                <Mail className="h-4 w-4 shrink-0 text-brand-orange" /> nazarfajar@yahoo.com
+              </a>
+              <a href="tel:+923006952881" className="flex items-center gap-2 hover:text-primary">
+                <Phone className="h-4 w-4 shrink-0 text-brand-orange" /> +92 300 6952881
+              </a>
+              <a
+                href="https://www.facebook.com/share/1LmWxgSEUC/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center gap-2 hover:text-primary"
+              >
+                <Facebook className="h-4 w-4 shrink-0 text-brand-orange" /> Facebook
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <p className="text-muted-foreground">
+              Nazar Abbas is a highly experienced professional with 15 years of expertise in
+              agriculture machinery, land development, irrigation systems, and resource
+              management. Since founding the company, he has built diversified experience across
+              engineering and management — successfully introducing modern, reliable farming
+              technologies to farmers and contractors across Pakistan.
+            </p>
+            <p className="mt-4 text-muted-foreground">
+              <strong>Academic background:</strong> He holds BSc and MSc degrees in Engineering
+              Geology. This strong academic foundation, combined with his hands-on experience,
+              allows him to deliver effective, durable, and sustainable solutions for land
+              development and the agriculture sector.
+            </p>
+
+            <div className="mt-6 rounded-2xl border border-border bg-secondary/40 p-6">
+              <p className="text-sm font-bold uppercase tracking-wider text-brand-orange">
+                Vision
+              </p>
+              <p className="mt-2 text-muted-foreground">
+                To transform agricultural infrastructure in Pakistan by integrating multiple
+                engineering disciplines — Engineering Geology, Mechanical Engineering, Electrical
+                Engineering, and Precision Technology — delivering innovative, high-performance
+                products that help farmers increase productivity, conserve water, and achieve
+                long-term sustainability.
+              </p>
+            </div>
+
+            <div className="mt-8 grid gap-4 sm:grid-cols-2">
+              {founderHighlights.map((f) => (
+                <Link
+                  key={f.t}
+                  to={f.href}
+                  className="rounded-xl border border-border bg-card p-5 transition hover:shadow-[var(--shadow-elegant)]"
+                >
+                  <f.icon className="h-5 w-5 text-brand-orange" />
+                  <p className="mt-2 font-bold">{f.t}</p>
+                  <p className="mt-1 text-sm text-muted-foreground">{f.d}</p>
+                </Link>
+              ))}
+            </div>
           </div>
         </div>
       </section>
