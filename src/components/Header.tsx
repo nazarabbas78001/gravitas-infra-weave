@@ -74,6 +74,7 @@ export function Header() {
             </div>
 
             <NavLink to="/why-choose-us">Why Choose Us</NavLink>
+            <NavLink to="/gallery">Gallery</NavLink>
 
             <Link
               to="/contact"
@@ -149,6 +150,9 @@ export function Header() {
 
               <MobileLink to="/why-choose-us" onClick={() => setOpen(false)}>
                 Why Choose Us
+              </MobileLink>
+              <MobileLink to="/gallery" onClick={() => setOpen(false)}>
+                Gallery
               </MobileLink>
 
               <Link

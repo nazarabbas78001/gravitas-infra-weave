@@ -33,6 +33,11 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link to="/gallery" className="hover:text-brand-yellow">
+                Gallery
+              </Link>
+            </li>
+            <li>
               <Link to="/contact" className="hover:text-brand-yellow">
                 Contact
               </Link>
