@@ -1,5 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import aboutImg from "@/assets/about.jpg";
+import ceoImg from "@/assets/ceo-nazar-abbas.jpg";
 import {
   Target,
   Eye,
@@ -221,9 +222,11 @@ function AboutPage() {
 
         <div className="mt-10 grid gap-8 lg:grid-cols-[320px_1fr] lg:gap-12">
           <div className="h-fit rounded-3xl border border-border bg-card p-8 text-center lg:text-left">
-            <div className="mx-auto grid h-24 w-24 place-items-center rounded-full bg-gradient-to-br from-brand-orange to-brand-flame text-2xl font-extrabold text-white lg:mx-0">
-              NA
-            </div>
+            <img
+              src={ceoImg}
+              alt="Nazar Abbas, CEO & Founder"
+              className="mx-auto h-24 w-24 rounded-full object-cover lg:mx-0"
+            />
             <h3 className="mt-5 text-xl font-extrabold">Nazar Abbas</h3>
             <p className="mt-1 text-sm font-semibold text-brand-teal">CEO &amp; Founder</p>
             <p className="text-sm text-muted-foreground">
